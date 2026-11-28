@@ -1,0 +1,12 @@
+PYTHON FILE-HANDLING PROCESSING REPORT
+----------------------------------------
+Last Name: Julian
+Student ID: TUPM-26-1916
+Seed Digit: 6
+ID Sum: 25
+Verification Value: 156
+Dataset Sample Size: 75
+Valid Records: 75
+Average Global Active Power: 4.040
+JSON File: Julian_TUPM-26-1916_record.json
+Backup File: Julian_TUPM-26-1916_record.csv

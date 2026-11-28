@@ -1,0 +1,5 @@
+Student: Julian
+Student ID: TUPM-26-1916
+Seed digit: 6
+ID sum: 25
+Verification value: 156
